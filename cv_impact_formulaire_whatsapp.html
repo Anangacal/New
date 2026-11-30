@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="CV IMPACT — commande de CV professionnels et lettres de motivation au Cameroun. Remplissez le formulaire et envoyez votre demande directement sur WhatsApp.">
+<meta name="keywords" content="création CV Cameroun, CV professionnel, lettre de motivation, CV Yaoundé, CV Impact">
+<meta name="theme-color" content="#10243a">
+<title>CV IMPACT | Commandez votre CV</title>
+<style>
+:root{--navy:#10243a;--blue:#1769aa;--gold:#f2b84b;--ink:#172536;--muted:#637184;--line:#dce4ed;--bg:#f3f6fa;--white:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+header{background:linear-gradient(120deg,#10243a,#174b75);color:#fff;padding:28px 18px 42px}
+.wrap{max-width:980px;margin:auto}.top{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.brand{font-weight:900;letter-spacing:1.5px;font-size:22px}.brand span{color:var(--gold)}
+.tag{font-size:12px;color:#d7e4f0}.hero{padding:35px 0 5px;max-width:650px}.hero h1{font-size:clamp(30px,5vw,46px);line-height:1.1;margin:0 0 12px}.hero p{color:#d9e6f2;margin:0;font-size:16px}
+main{padding:26px 16px 60px}.layout{display:grid;grid-template-columns:1fr 310px;gap:22px;align-items:start}
+.card{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:0 8px 24px #10243a0c}
+h2{font-size:21px;margin:0 0 6px;color:var(--navy)}.intro{margin:0 0 20px;color:var(--muted);font-size:14px}
+.section{border-top:1px solid var(--line);padding-top:18px;margin-top:20px}.section h3{font-size:15px;margin:0 0 12px;color:var(--blue)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field{display:flex;flex-direction:column;gap:6px;margin-bottom:13px}.field.full{grid-column:1/-1}
+label{font-size:13px;font-weight:700;color:#34465a}input,select,textarea{width:100%;border:1px solid #cbd6e2;border-radius:9px;padding:12px 11px;font:inherit;font-size:14px;background:#fff;color:var(--ink)}
+textarea{min-height:90px;resize:vertical}input:focus,select:focus,textarea:focus{outline:2px solid #b8d9f4;border-color:var(--blue)}
+small.help{font-size:11px;color:var(--muted)}.prices{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.price{border:1px solid var(--line);border-radius:10px;padding:12px;font-size:13px}.price b{display:block;color:var(--navy);margin-bottom:4px}.price strong{color:var(--blue)}
+.summary{background:#f0f6fc;border:1px solid #d6e6f5;border-radius:12px;padding:15px;margin:18px 0}
+.summaryline{display:flex;justify-content:space-between;gap:10px;font-size:14px}.total{font-size:21px;font-weight:800;color:var(--navy);margin-top:7px}
+button{width:100%;border:0;border-radius:10px;background:#159653;color:#fff;padding:15px 18px;font-weight:800;font-size:16px;cursor:pointer}
+button:hover{background:#107c43}.privacy{font-size:11px;color:var(--muted);margin:12px 0 0}
+.side h3{margin:0 0 10px;color:var(--navy)}.side p{font-size:13px;color:var(--muted)}.step{display:flex;gap:10px;margin:15px 0;font-size:13px}.num{width:25px;height:25px;flex:none;border-radius:50%;background:#e7f1fa;color:var(--blue);font-weight:800;display:grid;place-items:center}
+.pill{display:inline-block;background:#fff3d8;color:#80540a;border-radius:30px;padding:5px 10px;font-size:11px;font-weight:700}
+footer{text-align:center;color:#718094;font-size:12px;padding:20px}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.side{order:2}.grid{grid-template-columns:1fr}.prices{grid-template-columns:1fr 1fr}.top{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="top"><div class="brand">CV <span>IMPACT</span></div><div class="tag">Des candidatures qui font la différence</div></div>
+  <div class="hero"><h1>Votre prochain CV commence ici.</h1><p>Choisissez votre formule, renseignez vos informations et envoyez votre commande directement à CV IMPACT sur WhatsApp.</p></div>
+</div></header>
+<main><div class="wrap layout">
+<section class="card">
+<h2>Formulaire de commande</h2>
+<p class="intro">Remplissez les champs utiles. Les informations seront préparées dans un message WhatsApp à envoyer.</p>
+<form id="orderForm">
+  <div class="section" style="border:0;padding:0;margin:0">
+    <h3>1. Votre commande</h3>
+    <div class="grid">
+      <div class="field"><label for="service">Service souhaité *</label><select id="service" required><option value="">Choisir un service</option><option value="CV professionnel">CV professionnel</option><option value="Lettre de motivation">Lettre de motivation</option><option value="CV + lettre de motivation">CV + lettre de motivation</option></select></div>
+      <div class="field"><label for="formula">Formule / tarif *</label><select id="formula" required><option value="">Choisir une formule</option></select></div>
+    </div>
+    <div class="prices">
+      <div class="price"><b>CV professionnel</b>Essentiel <strong>1 500 FCFA</strong><br>Classique <strong>2 500 FCFA</strong><br>Moderne <strong>3 500 FCFA</strong><br>Premium <strong>5 000 FCFA</strong></div>
+      <div class="price"><b>Lettre de motivation</b>Simple <strong>1 000 FCFA</strong><br>Personnalisée <strong>2 000 FCFA</strong><br>Premium <strong>3 000 FCFA</strong></div>
+    </div>
+  </div>
+  <div class="section">
+    <h3>2. Vos coordonnées</h3>
+    <div class="grid">
+      <div class="field"><label for="name">Nom et prénom(s) *</label><input id="name" required placeholder="Ex. Jean Calvin Ananga"></div>
+      <div class="field"><label for="phone">Votre numéro de téléphone *</label><input id="phone" required type="tel" placeholder="Ex. 6XX XX XX XX"></div>
+      <div class="field"><label for="email">Adresse e-mail</label><input id="email" type="email" placeholder="Ex. nom@email.com"></div>
+      <div class="field"><label for="city">Ville *</label><input id="city" required placeholder="Ex. Yaoundé"></div>
+    </div>
+  </div>
+  <div class="section">
+    <h3>3. Informations pour votre CV</h3>
+    <div class="grid">
+      <div class="field"><label for="target">Poste ou domaine recherché *</label><input id="target" required placeholder="Ex. Technicien électrotechnique"></div>
+      <div class="field"><label for="level">Niveau d'études</label><input id="level" placeholder="Ex. BAC, BTS, Licence..."></div>
+      <div class="field full"><label for="education">Formation et établissements</label><textarea id="education" placeholder="Diplômes, spécialités, établissements et années..."></textarea></div>
+      <div class="field full"><label for="experience">Expériences professionnelles / stages</label><textarea id="experience" placeholder="Entreprise, poste, dates et principales missions..."></textarea></div>
+      <div class="field full"><label for="skills">Compétences et logiciels maîtrisés</label><textarea id="skills" placeholder="Ex. installation électrique, maintenance, Excel, AutoCAD..."></textarea></div>
+      <div class="field full"><label for="languages">Langues, qualités et certifications</label><textarea id="languages" placeholder="Ex. Français, anglais, travail en équipe..."></textarea></div>
+      <div class="field full"><label for="extra">Autres précisions / consignes</label><textarea id="extra" placeholder="Couleurs souhaitées, type de candidature, informations complémentaires..."></textarea></div>
+    </div>
+    <small class="help">Vous pourrez aussi envoyer vos documents ou votre ancien CV dans la conversation WhatsApp après l'ouverture de WhatsApp.</small>
+  </div>
+  <div class="summary"><div class="summaryline"><span>Service</span><b id="sumService">Non choisi</b></div><div class="summaryline"><span>Formule</span><b id="sumFormula">Non choisie</b></div><div class="summaryline total"><span>Prix</span><span id="sumPrice">—</span></div></div>
+  <button type="submit">Envoyer ma demande sur WhatsApp</button>
+  <p class="privacy">En envoyant le formulaire, vous acceptez que ces informations soient transmises à CV IMPACT sur WhatsApp afin de traiter votre commande. N'envoyez que les informations nécessaires.</p>
+</form>
+</section>
+<aside class="card side">
+  <span class="pill">Commande simple et rapide</span>
+  <h3>Comment ça marche ?</h3>
+  <div class="step"><span class="num">1</span><span>Choisissez votre service et votre formule.</span></div>
+  <div class="step"><span class="num">2</span><span>Renseignez vos coordonnées et votre parcours.</span></div>
+  <div class="step"><span class="num">3</span><span>Appuyez sur le bouton WhatsApp et envoyez le message préparé.</span></div>
+  <div class="step"><span class="num">4</span><span>CV IMPACT reçoit votre demande et vous contacte pour la suite.</span></div>
+  <hr style="border:0;border-top:1px solid #e1e8ef;margin:20px 0">
+  <h3>Contact direct</h3><p>WhatsApp : <b>+237 652 99 13 58</b></p>
+  <p>Important : WhatsApp s'ouvrira avec votre demande préremplie. Vous devez encore appuyer sur « Envoyer » dans WhatsApp pour que nous la recevions.</p>
+</aside>
+</div></main>
+<footer>© <span id="year"></span> CV IMPACT — Création de CV et lettres de motivation</footer>
+<script>
+const whatsappNumber = "237652991358";
+const service = document.getElementById("service");
+const formula = document.getElementById("formula");
+const prices = {
+  "CV professionnel":[["Essentiel",1500],["Classique",2500],["Moderne",3500],["Premium",5000]],
+  "Lettre de motivation":[["Simple",1000],["Personnalisée",2000],["Premium",3000]],
+  "CV + lettre de motivation":[["Essentiel + simple",2500],["Classique + personnalisée",4500],["Premium + premium",8000]]
+};
+function updateFormulas(){
+  formula.innerHTML='<option value="">Choisir une formule</option>';
+  (prices[service.value]||[]).forEach(([name,price])=>{
+    const opt=document.createElement("option");opt.value=name+"|"+price;opt.textContent=name+" — "+price.toLocaleString("fr-FR")+" FCFA";formula.appendChild(opt);
+  });
+  updateSummary();
+}
+function updateSummary(){
+  const selected=formula.value.split("|");
+  document.getElementById("sumService").textContent=service.value||"Non choisi";
+  document.getElementById("sumFormula").textContent=selected[0]||"Non choisie";
+  document.getElementById("sumPrice").textContent=selected[1]?Number(selected[1]).toLocaleString("fr-FR")+" FCFA":"—";
+}
+service.addEventListener("change",updateFormulas);formula.addEventListener("change",updateSummary);
+document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("orderForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  if(!this.reportValidity())return;
+  const selected=formula.value.split("|");
+  if(!selected[1]){alert("Veuillez choisir une formule.");return;}
+  const get=id=>document.getElementById(id).value.trim()||"Non renseigné";
+  const message=[
+    "Bonjour CV IMPACT, je souhaite commander un service.",
+    "",
+    "=== MA COMMANDE ===",
+    "Service : "+service.value,
+    "Formule : "+selected[0],
+    "Prix affiché : "+Number(selected[1]).toLocaleString("fr-FR")+" FCFA",
+    "",
+    "=== MES COORDONNÉES ===",
+    "Nom : "+get("name"),
+    "Téléphone : "+get("phone"),
+    "E-mail : "+get("email"),
+    "Ville : "+get("city"),
+    "",
+    "=== INFORMATIONS POUR LE CV ===",
+    "Poste/domaine recherché : "+get("target"),
+    "Niveau d'études : "+get("level"),
+    "Formation : "+get("education"),
+    "Expériences/stages : "+get("experience"),
+    "Compétences/logiciels : "+get("skills"),
+    "Langues/qualités/certifications : "+get("languages"),
+    "Autres précisions : "+get("extra"),
+    "",
+    "Merci de me confirmer la suite de la commande."
+  ].join("\n");
+  window.location.href="https://wa.me/"+whatsappNumber+"?text="+encodeURIComponent(message);
+});
+</script>
+</body></html>
